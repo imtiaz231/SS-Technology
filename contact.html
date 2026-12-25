@@ -1,0 +1,27 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Contact | SS Technology</title><link rel="icon" href="favicon.svg"><link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css"></head><body>
+<div class="top"><div class="wrap">Los Angeles, California, USA</div></div>
+<div class="bar"><nav class="wrap"><b>SS Technology</b><button id="menu" aria-expanded="false">Menu</button><div id="links"><a href="index.html">Home</a><a href="services.html">Services</a><a href="about.html">About</a><a href="team.html">Leadership</a><a href="contact.html" aria-current="page">Contact</a></div></nav></div>
+<main><section id="contact" class="wrap two">
+  <div>
+    <h2>Tell us about your project</h2>
+    <p>Fill in the form and we will contact you to arrange a meeting.</p>
+    <p><br>SS Technology<br>Los Angeles, California, USA</p>
+  </div>
+  <form id="form" action="https://api.web3forms.com/submit" method="POST">
+    <!-- 1) Paste your free key from web3forms.com below -->
+    <input type="hidden" name="access_key" value="5a3d0e4a-21e8-4e38-892f-5e0c8c20ce2f">
+    <input type="hidden" name="subject" value="New project request from the website">
+    <input type="checkbox" name="botcheck" style="display:none" tabindex="-1">
+    <label>Full name<input name="name" required autocomplete="name"></label>
+    <label>Email<input type="email" name="email" required autocomplete="email"></label>
+    <label>Company (optional)<input name="company"></label>
+    <label>Service
+      <select name="service">
+        <option>AI &amp; machine learning</option><option>Data science &amp; analytics</option><option>Web development &amp; SaaS</option><option>Custom software</option><option>DevOps &amp; cloud</option><option>Game development</option><option>Business growth &amp; support</option>
+      </select>
+    </label>
+    <label>Project details<textarea name="message" rows="5" required></textarea></label>
+    <button class="btn" type="submit">Send request</button>
+    <p id="status" role="status"></p>
+  </form>
+</section></main><footer><div class="wrap">© <span id="year">2026</span> SS Technology (System Support Technology), Los Angeles, California, USA</div></footer><script src="script.js"></script></body></html>
